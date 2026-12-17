@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文关键图对比"
+  short_description: "从本机论文、科研图库和七刊论文库查找并核验关键原图，按需比较或生成分析 PDF。"
+  default_prompt: "使用 $paper-figure-compare 查找能呈现这个问题的论文关键图，核验原图并说明每张图值得参考的构图。"
+policy:
+  allow_implicit_invocation: true
